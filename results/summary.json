@@ -1,0 +1,32 @@
+{
+  "seeds": 5,
+  "fk_integrity_synth": [
+    1.0,
+    1.0
+  ],
+  "accounts_per_customer_ref_vs_synth": [
+    2.424033333333333,
+    2.4344
+  ],
+  "txns_per_account_ref_vs_synth": [
+    28.670808379315723,
+    28.96567163872544
+  ],
+  "amount_mean_ref_vs_synth": [
+    190.15199481914684,
+    190.44622698425323
+  ],
+  "amount_median_ref_vs_synth": [
+    76.38201417631896,
+    77.69301317425433
+  ],
+  "churn_rate_ref_vs_synth": [
+    0.1122,
+    0.1424
+  ],
+  "corr_matrix_mean_abs_diff": 0.027301331845157834,
+  "auc_train_reference": 0.7951638175990476,
+  "auc_train_synthetic": 0.7891567873560218,
+  "nn_dist_synth_to_ref": 0.49523975180504454,
+  "nn_dist_ref_to_ref": 0.48812551429289763
+}
